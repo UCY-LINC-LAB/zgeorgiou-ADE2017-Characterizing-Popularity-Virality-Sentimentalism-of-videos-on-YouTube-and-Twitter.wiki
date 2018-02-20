@@ -1,1 +1,1 @@
-![High Level Architecture](https://drive.google.com/file/d/1vCq4Q0M87tk8v0NfYjV2iPDYJvVVmxVj)
+![High Level Architecture](https://www.cs.ucy.ac.cy/~zgeorg03/public/yttresearch/high-level-architecture.png)
