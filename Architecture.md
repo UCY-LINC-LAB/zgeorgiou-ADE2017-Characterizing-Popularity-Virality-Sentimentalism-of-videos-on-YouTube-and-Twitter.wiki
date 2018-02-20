@@ -1,1 +1,1 @@
-![High Level Architecture](https://drive.google.com/file/d/1vCq4Q0M87tk8v0NfYjV2iPDYJvVVmxVj/view?usp=sharing)
+![High Level Architecture](https://drive.google.com/file/d/1vCq4Q0M87tk8v0NfYjV2iPDYJvVVmxVj/view)
